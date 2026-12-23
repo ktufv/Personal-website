@@ -2,7 +2,7 @@
 
 # Ktufv的个人博客
 
-**产品经理的数字花园 · 记录产品、设计与 AI 的每一次折腾**
+**数字花园 · 记录产品、设计与 AI 的每一次折腾**
 
 [![Website](https://img.shields.io/badge/Website-ktufv.go.altare.global-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ktufv.go.altare.global)
 [![GitHub](https://img.shields.io/badge/GitHub-@ktufv-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ktufv)
@@ -16,7 +16,7 @@
 
 ## 关于这个站
 
-你好，我是 **ktufv**，一名产品经理。
+你好，我是 **ktufv**。
 
 这里是我的个人博客与作品集：把做过的产品、踩过的坑、和 AI 一起折腾出来的东西，慢慢整理成一个能长期生长的地方。不追热点，不堆废话，只记录真正动手做过的东西。
 
